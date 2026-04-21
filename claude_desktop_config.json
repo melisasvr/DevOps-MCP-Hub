@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "devops-mcp-hub": {
+      "command": "python",
+      "args": ["C:\\Users\\melis\\OneDrive\\Masaüstü\\DevOps MCP Hub\\server.py"]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+# config.yaml — DevOps MCP Hub configuration
+# All values here can be overridden by environment variables.
+# Sensitive values (tokens, API keys) should be set via env vars, not here.
+
+server:
+  transport: stdio          # 'stdio' for Claude Desktop/Cursor, 'streamable-http' for test client
+  host: 127.0.0.1
+  port: 8000
+  log_level: INFO           # DEBUG | INFO | WARNING | ERROR
+
+github:
+  # token: ""               # Set via GITHUB_TOKEN env var (do NOT commit real tokens)
+  max_retries: 3
+  retry_base_delay: 1.0     # seconds — doubles each retry (exponential backoff)
+  retry_max_delay: 60.0
+
+groq:
+  # api_key: ""             # Set via GROQ_API_KEY env var — free at https://console.groq.com
+  model: llama3-8b-8192     # Fast, free-tier model. Alternatives: mixtral-8x7b-32768
+  max_tokens: 1024
+  temperature: 0.2          # Low temp = more deterministic/factual incident analysis
+  max_retries: 3
+  retry_base_delay: 2.0
+
+database:
+  enabled: true
+  path: devops_mcp_hub.db   # SQLite file — created automatically on first run
