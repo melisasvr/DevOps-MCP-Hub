@@ -86,7 +86,7 @@ Edit your Claude Desktop config at `~/Library/Application Support/Claude/claude_
 }
 ```
 
-Restart Claude Desktop and ask: *"Fetch issue #1 from octocat/Hello-World"* — Claude will call your server automatically.
+Restart Claude Desktop and ask: *"Fetch issue #1 from octocat/Hello-World"* Claude will automatically call your server.
 
 ---
 
@@ -150,13 +150,13 @@ Contributions are welcome! Here's how to get started:
 3. **Make your changes** and add tests if applicable
 4. **Commit** with a clear message:
    ```bash
-   git commit -m "feat: add PagerDuty incident tool"
+   git commit -m "feat: add PagerDuty incident tool."
    ```
 5. **Push** to your fork:
    ```bash
    git push origin feature/your-feature-name
    ```
-6. **Open a Pull Request** — describe what you changed and why
+6. **Open a Pull Request**, describe what you changed and why
 
 ### Ideas for contributions
 - Real Kubernetes integration using the `kubernetes` Python client
